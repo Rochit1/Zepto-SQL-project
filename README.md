@@ -49,7 +49,7 @@ The dataset contains product-level information including:
 
 ---
 
-## 📊 Key Insights (Example)
+## 📊 Key Insights
 
 * Certain categories contribute significantly higher revenue compared to others
 * High discount products are not always the most cost-efficient
@@ -63,9 +63,10 @@ The dataset contains product-level information including:
 ```
 Zepto-SQL-project/
 │
-├── queries.sql
-├── dataset.csv (if included)
+├── data
+├── sql
 ├── README.md
+├── insights.md
 ```
 
 ---
@@ -74,7 +75,7 @@ Zepto-SQL-project/
 
 1. Clone the repository
 2. Import dataset into PostgreSQL
-3. Run SQL queries from `queries.sql`
+3. Run SQL queries from 'sql'
 4. Explore insights and modify queries
 
 ---

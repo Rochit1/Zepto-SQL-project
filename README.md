@@ -79,14 +79,6 @@ Zepto-SQL-project/
 
 ---
 
-## 📌 Author
-
-**Rochit Surana**
-B.Tech Industrial & Production Engineering
-Interested in Business Analytics & Data Science
-
----
-
 ## ⭐ Future Improvements
 
 * Add Power BI / Tableau dashboard
